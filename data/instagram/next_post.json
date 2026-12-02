@@ -1,10 +1,17 @@
 {
-  "item_id": "420",
-  "caption": "汚れを気にして、バッグを選ぶのやめませんか。\n\nナイロン素材だから、ちょっとした汚れは気にしなくていい。\n調整できるストラップで、背負い方も気分で変えられる。\nカーキ・ブラック・オレンジ、どれも日常に溶け込む色。\n\nSサイズ(幅30×高さ25×奥行10cm、270g)、¥10,720\n詳細は @sacoche_sacolla のプロフィールリンクから 🍂\n\n#サコッシュ #ナイロンバッグ #散歩コーデ #シンプルコーデ #身軽に暮らす",
-  "cover_top": "汚れを気にしない毎日へ",
-  "cover_left": "軽量ナイロン",
+  "item_id": "398",
+  "caption": "水筒とスマホ、両方持ちたい日ってありますよね。\n\nボトルホルダー付きで、飲み物は外に出したまま。\nサイドポケットには鍵やICカードをサッと。\nそのままアウトドアにも、買い物にも持っていける。\n\n高さ27cm、幅12cm、奥行き6cm。\nすっきりしたサイズに、機能がちゃんと詰まってます。¥3,160\n\n詳細は @sacoche_sacolla のプロフィールリンクから 💧\n\n#サコッシュ #撥水バッグ #お出かけコーデ #身軽に暮らす #サコッシュバッグ",
+  "cover_top": "水筒もスマホも手ぶらで",
+  "cover_left": "防水ボトルホルダー",
   "cover_right": "サコッシュ",
-  "media_type": "single",
-  "image_url": "",
-  "image_urls": []
+  "media_type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/masayuki-ido/ec_auto_sourcing/main/data/instagram/covers/398.jpg",
+    "https://fulmo-img-server.com/sacoche-sacolla/6aa2e073-a6d0-4b9d-8443-9f5945201abf.jpg",
+    "https://fulmo-img-server.com/sacoche-sacolla/6bcc69c5-abbc-4ff9-9b80-b6fc2413f98e.jpg",
+    "https://fulmo-img-server.com/sacoche-sacolla/50f5dc97-2524-4ee8-a401-dd758d295098.jpg",
+    "https://fulmo-img-server.com/sacoche-sacolla/87bb325f-aab8-4b10-a335-6629f0f1bac6.jpg",
+    "https://fulmo-img-server.com/sacoche-sacolla/b299ce9e-4cca-4ebb-81ce-091d37257863.jpg"
+  ],
+  "image_url": ""
 }
